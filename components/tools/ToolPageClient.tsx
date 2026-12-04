@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useMemo } from 'react';
+import { useEffect, useMemo } from 'react';
 import Link from 'next/link';
 import { useDeferredSearchParams } from '@/components/common/SearchParamsBridge';
 import { useTheme } from 'next-themes';
@@ -88,7 +88,6 @@ export default function ToolPageClient({
   // equals 'light', which selected the bright dark-mode palette on light pages
   const { resolvedTheme } = useTheme();
   const { createHref } = useLocalizedRouter();
-  const [usageCount, setUsageCount] = useState(0);
 
   // Tool label system
   const toolLabel = useToolLabel(toolId);
@@ -99,9 +98,6 @@ export default function ToolPageClient({
   const initialInput = searchParams?.get('input') || undefined;
 
   useEffect(() => {
-    // Simulate usage count
-    setUsageCount(Math.floor(Math.random() * 5000) + 1000);
-
     // Track tool page view (once the query string is known, so
     // has_initial_input is accurate and the event fires a single time)
     if (toolId && searchParamsReady) {
