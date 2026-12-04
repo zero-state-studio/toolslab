@@ -16,6 +16,7 @@ import { UpdateNotification } from '@/components/UpdateNotification';
 import { Analytics } from '@vercel/analytics/next';
 import { cn } from '@/lib/utils';
 import { HtmlLangUpdater } from '@/components/HtmlLangUpdater';
+import { ADS_ENABLED, ADSENSE_CLIENT } from '@/lib/ads/config';
 
 // Analytics Debug Panel (only in development)
 const AnalyticsDebugPanel = dynamic(
@@ -41,9 +42,8 @@ const jetbrainsMono = JetBrains_Mono({
   variable: '--font-jetbrains-mono',
 });
 
-const adsenseClient = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
-const adsEnabled =
-  process.env.NEXT_PUBLIC_ENABLE_ADS === 'true' && Boolean(adsenseClient);
+const adsenseClient = ADSENSE_CLIENT;
+const adsEnabled = ADS_ENABLED;
 
 // Google's official snippet: announces to the AdSense tag that Funding Choices
 // is already loading, so it doesn't fetch a second copy. Runs from <head>, where
@@ -155,15 +155,14 @@ export async function RootDocument({
           )}
         {/* Google AdSense - consent handled by Google CMP (Privacy & messaging) */}
         {/* lazyOnload: ads must not compete with hydration for mobile CPU/bandwidth (INP) */}
-        {process.env.NEXT_PUBLIC_ENABLE_ADS === 'true' &&
-          process.env.NEXT_PUBLIC_ADSENSE_CLIENT && (
-            <Script
-              id="adsbygoogle-init"
-              src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${process.env.NEXT_PUBLIC_ADSENSE_CLIENT}`}
-              strategy="lazyOnload"
-              crossOrigin="anonymous"
-            />
-          )}
+        {adsEnabled && (
+          <Script
+            id="adsbygoogle-init"
+            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}
+            strategy="lazyOnload"
+            crossOrigin="anonymous"
+          />
+        )}
       </body>
     </html>
   );
