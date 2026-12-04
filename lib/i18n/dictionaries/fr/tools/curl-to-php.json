@@ -3,7 +3,7 @@
   "description": "Convertit les commandes cURL en code PHP avec Guzzle, cURL natif ou file_get_contents",
   "placeholder": "Collez ici votre commande cURL...",
   "meta": {
-    "title": "Convertisseur cURL vers PHP - Guzzle, cURL & file_get_contents | ToolsLab",
+    "title": "Convertisseur cURL vers PHP - Guzzle & cURL natif",
     "description": "Convertissez des commandes cURL en code PHP en ligne gratuitement. Générez des snippets Guzzle, cURL natif ou file_get_contents avec headers, authentification et body JSON. Sans inscription, dans le navigateur.",
     "keywords": "cURL vers PHP, convertisseur cURL PHP, cURL Guzzle, cURL vers Laravel, générateur php curl, cURL vers file_get_contents"
   },

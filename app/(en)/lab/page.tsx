@@ -45,8 +45,9 @@ export const metadata: Metadata = {
       '70+ free developer tools in one private workspace. No signup, no tracking — just tools.',
     images: ['https://toolslab.dev/og-image.jpg'],
   },
+  // Personal workspace (favourites, history): no static content to index
   robots: {
-    index: true,
+    index: false,
     follow: true,
   },
   alternates: {
@@ -131,28 +132,28 @@ export default async function LabPage() {
 
   return (
     <>
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
-    />
-    <Suspense
-      fallback={
-        <div className="min-h-screen bg-background">
-          <div className="mx-auto max-w-7xl px-4 py-8">
-            <div className="animate-pulse space-y-6">
-              <div className="h-10 w-48 rounded bg-slate-200 dark:bg-white/[0.06]"></div>
-              <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-                <div className="h-48 rounded-2xl bg-slate-200 dark:bg-white/[0.06]"></div>
-                <div className="h-48 rounded-2xl bg-slate-200 dark:bg-white/[0.06]"></div>
-                <div className="h-48 rounded-2xl bg-slate-200 dark:bg-white/[0.06]"></div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
+      <Suspense
+        fallback={
+          <div className="min-h-screen bg-background">
+            <div className="mx-auto max-w-7xl px-4 py-8">
+              <div className="animate-pulse space-y-6">
+                <div className="h-10 w-48 rounded bg-slate-200 dark:bg-white/[0.06]"></div>
+                <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+                  <div className="h-48 rounded-2xl bg-slate-200 dark:bg-white/[0.06]"></div>
+                  <div className="h-48 rounded-2xl bg-slate-200 dark:bg-white/[0.06]"></div>
+                  <div className="h-48 rounded-2xl bg-slate-200 dark:bg-white/[0.06]"></div>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-      }
-    >
-      <LabPageClient locale="en" dictionary={dict} />
-    </Suspense>
+        }
+      >
+        <LabPageClient locale="en" dictionary={dict} />
+      </Suspense>
     </>
   );
 }

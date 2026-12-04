@@ -93,52 +93,6 @@ const structuredData = [
       'No Signup Required',
     ],
   },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: [
-      {
-        '@type': 'Question',
-        name: 'Are ToolsLab tools really free?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Yes, all 72 tools are completely free, forever. No premium tier, no usage limits, no credit card required. ToolsLab is supported by privacy-respecting ads.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Is my data safe? Does ToolsLab store my input?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Your data never leaves your device. All processing happens 100% client-side in your browser. We do not store, log, or transmit your input data to any server.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Do I need to sign up or create an account?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'No signup, no account, no email required. Open any tool and start using it immediately.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'What types of developer tools does ToolsLab offer?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'ToolsLab offers 72 tools across 9 categories: Data & Conversion (JSON, CSV, XML, YAML), Encoding & Security (Base64, JWT, Hash, Password), PDF Tools (JPG to PDF, PNG to PDF), Text & Format (Markdown, Diff, Lorem Ipsum), Generators (UUID, QR Code, Color), Web & Design (Color Converter, CSS Minifier), Dev Utilities (Regex Tester, Timestamp), Formatters (JSON, SQL, HTML), and more.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Can I use ToolsLab offline?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Most tools work offline once the page is loaded, since all processing happens in your browser. Some features like tool search require connectivity.',
-        },
-      },
-    ],
-  },
 ];
 
 export default async function HomePage() {

@@ -5,11 +5,7 @@ import { useDeferredSearchParams } from '@/components/common/SearchParamsBridge'
 import { useLocalizedRouter } from '@/hooks/useLocalizedRouter';
 import { useDictionary } from '@/hooks/useDictionary';
 import Link from 'next/link';
-import {
-  tools,
-  categories,
-  type Tool,
-} from '@/lib/tools';
+import { tools, categories, type Tool } from '@/lib/tools';
 import { ToolCardWrapper } from '@/components/tools/ToolCardWrapper';
 import { ToolListItem } from '@/components/tools/ToolListItem';
 import {
@@ -75,7 +71,11 @@ interface ToolsHubContentProps {
   dictionary?: any;
 }
 
-const SORT_OPTIONS: { value: SortOption; label: string; icon: React.ElementType }[] = [
+const SORT_OPTIONS: {
+  value: SortOption;
+  label: string;
+  icon: React.ElementType;
+}[] = [
   { value: 'popular', label: 'Most Popular', icon: TrendingUp },
   { value: 'alphabetical', label: 'A → Z', icon: ArrowUpAZ },
   { value: 'recent', label: 'Recently Added', icon: Clock },
@@ -98,7 +98,8 @@ export default function ToolsHubContent({
     breadcrumb: { home: 'Home', allTools: 'All Tools' },
     header: {
       title: 'All Developer Tools',
-      subtitle: 'Complete collection of free browser-based tools. No signup, no tracking, instant results.',
+      subtitle:
+        'Complete collection of free browser-based tools. No signup, no tracking, instant results.',
     },
     search: { placeholder: "Search tools... (e.g. 'json', 'encode', 'hash')" },
     filters: { all: 'All', clearFilters: 'Clear filters' },
@@ -116,9 +117,33 @@ export default function ToolsHubContent({
       whyChoose: { title: 'Why Choose ToolsLab Tools?' },
       workflows: {
         title: 'Common Developer Workflows',
-        api: { title: 'API Development & Testing', tools: ['JSON Formatter', 'JWT Decoder', 'URL Encoder', 'Hash Generator'] },
-        data: { title: 'Data Migration & ETL', tools: ['CSV to JSON', 'Base64 Encoder', 'SQL Formatter', 'UUID Generator'] },
-        security: { title: 'Security & Authentication', tools: ['JWT Decoder', 'Hash Generator', 'Password Generator', 'Base64'] },
+        api: {
+          title: 'API Development & Testing',
+          tools: [
+            'JSON Formatter',
+            'JWT Decoder',
+            'URL Encoder',
+            'Hash Generator',
+          ],
+        },
+        data: {
+          title: 'Data Migration & ETL',
+          tools: [
+            'CSV to JSON',
+            'Base64 Encoder',
+            'SQL Formatter',
+            'UUID Generator',
+          ],
+        },
+        security: {
+          title: 'Security & Authentication',
+          tools: [
+            'JWT Decoder',
+            'Hash Generator',
+            'Password Generator',
+            'Base64',
+          ],
+        },
       },
     },
   };
@@ -144,7 +169,9 @@ export default function ToolsHubContent({
     }
 
     if (categoryFilter && categoryFilter !== 'all') {
-      result = result.filter((tool) => tool.categories.includes(categoryFilter));
+      result = result.filter((tool) =>
+        tool.categories.includes(categoryFilter)
+      );
     }
 
     switch (sort) {
@@ -243,11 +270,18 @@ export default function ToolsHubContent({
 
           {/* H1 */}
           <h1 className="mb-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-4xl">
-            All{' '}
-            <span className="bg-gradient-to-r from-violet-400 via-violet-300 to-amber-400 bg-clip-text text-transparent">
-              Developer
-            </span>{' '}
-            Tools
+            {locale && locale !== 'en' ? (
+              // Localized heading: the dictionary title minus its SEO tail
+              t.header.title.split(' - ')[0]
+            ) : (
+              <>
+                All{' '}
+                <span className="bg-gradient-to-r from-violet-400 via-violet-300 to-amber-400 bg-clip-text text-transparent">
+                  Developer
+                </span>{' '}
+                Tools
+              </>
+            )}
           </h1>
 
           <p className="mx-auto mb-5 max-w-xl text-sm text-slate-600 dark:text-slate-400 sm:text-base">
@@ -281,11 +315,9 @@ export default function ToolsHubContent({
       {/* ── MAIN LAYOUT: SIDEBAR + CONTENT ───────────────────────── */}
       <div className="relative z-10 mx-auto max-w-7xl px-4 pb-10 pt-2">
         <div className="flex gap-6">
-
           {/* ── SIDEBAR (desktop only) ── */}
           <aside className="hidden w-56 flex-shrink-0 lg:block">
             <div className="sticky top-16 space-y-6">
-
               {/* Categories */}
               <div>
                 <p className="mb-2 px-3 font-mono text-[10px] uppercase tracking-widest text-slate-500">
@@ -304,13 +336,17 @@ export default function ToolsHubContent({
                   >
                     <LayoutGrid className="h-4 w-4 flex-shrink-0" />
                     <span>All Tools</span>
-                    <span className="ml-auto font-mono text-xs opacity-50">{totalTools}</span>
+                    <span className="ml-auto font-mono text-xs opacity-50">
+                      {totalTools}
+                    </span>
                   </button>
 
                   {categories.map((category) => {
                     const Icon = categoryIcons[category.id] || LayoutGrid;
                     const isActive = categoryFilter === category.id;
-                    const count = tools.filter((t) => t.categories.includes(category.id)).length;
+                    const count = tools.filter((t) =>
+                      t.categories.includes(category.id)
+                    ).length;
                     const color = categoryColors[category.id] || '#8b5cf6';
                     return (
                       <button
@@ -328,9 +364,12 @@ export default function ToolsHubContent({
                           style={{ color: isActive ? color : `${color}99` }}
                         />
                         <span className="truncate">
-                          {dictionary?.categories?.[category.id]?.name || category.name}
+                          {dictionary?.categories?.[category.id]?.name ||
+                            category.name}
                         </span>
-                        <span className="ml-auto font-mono text-xs opacity-50">{count}</span>
+                        <span className="ml-auto font-mono text-xs opacity-50">
+                          {count}
+                        </span>
                       </button>
                     );
                   })}
@@ -379,7 +418,6 @@ export default function ToolsHubContent({
 
           {/* ── MAIN CONTENT ── */}
           <main className="min-w-0 flex-1">
-
             {/* Mobile: horizontal category chips */}
             <div className="mb-4 overflow-x-auto lg:hidden">
               <div className="flex gap-2 pb-2">
@@ -395,22 +433,30 @@ export default function ToolsHubContent({
                   All ({totalTools})
                 </button>
                 {categories.map((cat) => {
-                  const count = tools.filter((t) => t.categories.includes(cat.id)).length;
+                  const count = tools.filter((t) =>
+                    t.categories.includes(cat.id)
+                  ).length;
                   const isActive = categoryFilter === cat.id;
                   return (
                     <button
                       key={cat.id}
                       onClick={() => updateFilters('category', cat.id)}
                       className={cn(
-                        'flex-shrink-0 flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium transition-all',
+                        'flex flex-shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium transition-all',
                         isActive
                           ? 'bg-violet-600 text-white shadow-md'
                           : 'bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-white/[0.05] dark:text-slate-300'
                       )}
                     >
-                      <ToolIcon id={cat.id} type="category" className="h-4 w-4 flex-shrink-0" />
+                      <ToolIcon
+                        id={cat.id}
+                        type="category"
+                        className="h-4 w-4 flex-shrink-0"
+                      />
                       {dictionary?.categories?.[cat.id]?.name || cat.name}
-                      <span className="font-mono text-[10px] opacity-60">({count})</span>
+                      <span className="font-mono text-[10px] opacity-60">
+                        ({count})
+                      </span>
                     </button>
                   );
                 })}
@@ -425,11 +471,14 @@ export default function ToolsHubContent({
                 </span>{' '}
                 {filteredTools.length === 1 ? 'tool' : 'tools'}
                 {activeCategory && (
-                  <span> in {dictionary?.categories?.[activeCategory.id]?.name || activeCategory.name}</span>
+                  <span>
+                    {' '}
+                    in{' '}
+                    {dictionary?.categories?.[activeCategory.id]?.name ||
+                      activeCategory.name}
+                  </span>
                 )}
-                {search && (
-                  <span> matching &ldquo;{search}&rdquo;</span>
-                )}
+                {search && <span> matching &ldquo;{search}&rdquo;</span>}
               </p>
 
               <div className="flex items-center gap-2">
@@ -440,7 +489,9 @@ export default function ToolsHubContent({
                   className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-violet-500/20 dark:border-white/[0.06] dark:bg-white/[0.03] dark:text-slate-300 lg:hidden"
                 >
                   {SORT_OPTIONS.map((opt) => (
-                    <option key={opt.value} value={opt.value}>{opt.label}</option>
+                    <option key={opt.value} value={opt.value}>
+                      {opt.label}
+                    </option>
                   ))}
                 </select>
 
@@ -501,7 +552,11 @@ export default function ToolsHubContent({
               ) : (
                 <div className="space-y-2">
                   {filteredTools.map((tool) => (
-                    <ToolListItem key={tool.id} tool={tool} dictionary={dictionary} />
+                    <ToolListItem
+                      key={tool.id}
+                      tool={tool}
+                      dictionary={dictionary}
+                    />
                   ))}
                 </div>
               )}
@@ -513,7 +568,6 @@ export default function ToolsHubContent({
       {/* ── SEO SECTION ───────────────────────────────────────────── */}
       <section className="relative z-10 border-t border-slate-200 bg-slate-50 py-10 dark:border-white/[0.06] dark:bg-white/[0.01]">
         <div className="mx-auto max-w-7xl px-4">
-
           {/* Why ToolsLab */}
           <div className="mb-8">
             <h2 className="mb-2 text-2xl font-bold text-slate-900 dark:text-white">
@@ -524,12 +578,42 @@ export default function ToolsHubContent({
             </p>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {[
-                { icon: Shield, title: 'Complete Privacy', description: 'All processing happens in your browser — no data ever leaves your device.' },
-                { icon: Zap, title: 'Instant Results', description: 'Real-time processing with no server round-trips. Results appear as you type.' },
-                { icon: CheckCircle2, title: 'Free Forever', description: 'No registration, no subscription, no hidden costs. Everything is 100% free.' },
-                { icon: Lock, title: 'No Signup Required', description: 'Open any tool and start using it immediately. No account needed.' },
-                { icon: Settings, title: 'Mobile-Friendly', description: 'Fully responsive design works perfectly on any device or screen size.' },
-                { icon: Clock, title: 'Always Up-to-Date', description: 'Regular updates with new tools, features, and bug fixes every week.' },
+                {
+                  icon: Shield,
+                  title: 'Complete Privacy',
+                  description:
+                    'All processing happens in your browser — no data ever leaves your device.',
+                },
+                {
+                  icon: Zap,
+                  title: 'Instant Results',
+                  description:
+                    'Real-time processing with no server round-trips. Results appear as you type.',
+                },
+                {
+                  icon: CheckCircle2,
+                  title: 'Free Forever',
+                  description:
+                    'No registration, no subscription, no hidden costs. Everything is 100% free.',
+                },
+                {
+                  icon: Lock,
+                  title: 'No Signup Required',
+                  description:
+                    'Open any tool and start using it immediately. No account needed.',
+                },
+                {
+                  icon: Settings,
+                  title: 'Mobile-Friendly',
+                  description:
+                    'Fully responsive design works perfectly on any device or screen size.',
+                },
+                {
+                  icon: Clock,
+                  title: 'Always Up-to-Date',
+                  description:
+                    'Regular updates with new tools, features, and bug fixes every week.',
+                },
               ].map((item) => {
                 const Icon = item.icon;
                 return (

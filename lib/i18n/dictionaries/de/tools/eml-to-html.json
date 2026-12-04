@@ -3,7 +3,7 @@
   "description": "EML-E-Mail-Dateien in HTML umwandeln mit Kopfzeilen-Extraktion, Anhangverarbeitung und mehreren Anzeigemodi",
   "placeholder": "Laden Sie eine EML-Datei hoch oder fuegen Sie den EML-Inhalt hier ein...",
   "meta": {
-    "title": "EML-zu-HTML-Konverter - MIME, Anhaenge und Kopfzeilen analysieren",
+    "title": "EML-zu-HTML-Konverter - MIME, Anhänge und Header",
     "description": "EML-Dateien kostenlos online in HTML umwandeln - MIME-Kopfzeilen analysieren, Anhaenge extrahieren, E-Mail-Inhalte anzeigen. Unterstuetzt Outlook und Thunderbird. Ohne Anmeldung."
   },
   "tagline": "EML-E-Mail-Dateien in HTML umwandeln mit erweiterter Analyse und mehreren Anzeigemodi",

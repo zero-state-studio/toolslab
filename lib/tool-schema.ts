@@ -33,11 +33,6 @@ export async function generateToolSchema(toolId: string, locale: Locale = 'en') 
   const categoryName = tool.categories[0] || 'dev';
   const inLanguage = localeToLanguageTag[locale] || 'en-US';
 
-  // FAQ must match the declared inLanguage: use localized templates and the
-  // localized tool title, falling back to English when missing.
-  const faqTemplates = await loadFaqSchemaTemplates(locale);
-  const localizedToolName = seo.title || tool.name;
-
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -115,13 +110,6 @@ export async function generateToolSchema(toolId: string, locale: Locale = 'en') 
         ],
       },
 
-      // FAQPage schema
-      {
-        '@type': 'FAQPage',
-        '@id': `${toolUrl}#faq`,
-        mainEntity: generateToolFAQs(localizedToolName, faqTemplates),
-      },
-
       // SoftwareApplication schema (additional coverage)
       {
         '@type': 'SoftwareApplication',
@@ -166,83 +154,4 @@ function formatCategoryName(slug: string): string {
       .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
       .join(' ')
   );
-}
-
-interface FaqTemplate {
-  question: string;
-  answer: string;
-}
-
-/**
- * Load locale-specific FAQ schema templates from common.json
- * (common.faqSchema, with {toolName} placeholders).
- */
-async function loadFaqSchemaTemplates(
-  locale: Locale
-): Promise<FaqTemplate[] | null> {
-  try {
-    const mod = await import(`@/lib/i18n/dictionaries/${locale}/common.json`);
-    const templates = (mod.default as any)?.common?.faqSchema;
-    return Array.isArray(templates) && templates.length > 0 ? templates : null;
-  } catch {
-    return null;
-  }
-}
-
-function generateToolFAQs(toolName: string, templates: FaqTemplate[] | null) {
-  if (templates) {
-    const fill = (s: string) => s.replace(/\{toolName\}/g, toolName);
-    return templates.map((t) => ({
-      '@type': 'Question',
-      name: fill(t.question),
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: fill(t.answer),
-      },
-    }));
-  }
-
-  // Fallback: English hardcoded templates
-  return [
-    {
-      '@type': 'Question',
-      name: `Is the ${toolName} free to use?`,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: `Yes, our ${toolName} is completely free to use. No registration, payment, or subscription required. All features are available at no cost.`,
-      },
-    },
-    {
-      '@type': 'Question',
-      name: `Is my data secure when using the ${toolName}?`,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes, all data processing happens entirely in your browser. Your data never leaves your device or gets sent to our servers, ensuring complete privacy and security.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: `Can I use the ${toolName} offline?`,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes, once the page loads, the tool works completely offline. All processing is done client-side in your browser.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: `Do I need to create an account to use ${toolName}?`,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'No, you can use all our tools without creating an account. Simply visit the page and start using the tool immediately.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: `How do I use the ${toolName}?`,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: `Simply paste or type your content into the ${toolName} and get instant results. The tool provides real-time processing with immediate feedback and validation.`,
-      },
-    },
-  ];
 }

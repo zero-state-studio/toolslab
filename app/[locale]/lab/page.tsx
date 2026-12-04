@@ -22,22 +22,35 @@ interface LocaleLabPageProps {
 // Locale-specific metadata
 const localeMeta: Record<
   string,
-  { title: string; description: string; ogDescription: string; twitterTitle: string; twitterDescription: string; keywords: string[] }
+  {
+    title: string;
+    description: string;
+    ogDescription: string;
+    twitterTitle: string;
+    twitterDescription: string;
+    keywords: string[];
+  }
 > = {
   it: {
     title: 'Lab Sviluppatore - 70+ Strumenti Gratuiti Online',
     description:
       'Accedi a oltre 70 strumenti gratuiti per sviluppatori in un unico spazio privato. JSON formatter, encoder Base64, generatori hash, convertitori di codice e altro. Nessuna registrazione — segna i tuoi preferiti per accesso immediato.',
     ogDescription:
-      'Oltre 70 strumenti gratuiti per sviluppatori all\'istante. JSON formatter, encoder, generatori e altro. Nessuna registrazione — 100% privato, nel tuo browser.',
+      "Oltre 70 strumenti gratuiti per sviluppatori all'istante. JSON formatter, encoder, generatori e altro. Nessuna registrazione — 100% privato, nel tuo browser.",
     twitterTitle: 'Lab Sviluppatore - 70+ Strumenti Gratis | ToolsLab',
     twitterDescription:
       '70+ strumenti gratuiti per sviluppatori in uno spazio privato. Nessuna registrazione, nessun tracciamento.',
     keywords: [
-      'strumenti sviluppatore gratuiti', 'toolkit sviluppatore online', 'JSON formatter online',
-      'encoder Base64 gratis', 'spazio lavoro sviluppatore', 'strumenti codice online',
-      'generatore hash online', 'strumenti produttività sviluppatore',
-      'strumenti online gratuiti', 'strumenti sviluppatore browser',
+      'strumenti sviluppatore gratuiti',
+      'toolkit sviluppatore online',
+      'JSON formatter online',
+      'encoder Base64 gratis',
+      'spazio lavoro sviluppatore',
+      'strumenti codice online',
+      'generatore hash online',
+      'strumenti produttività sviluppatore',
+      'strumenti online gratuiti',
+      'strumenti sviluppatore browser',
     ],
   },
   es: {
@@ -50,10 +63,16 @@ const localeMeta: Record<
     twitterDescription:
       '70+ herramientas gratuitas para desarrolladores. Sin registro, sin rastreo — solo herramientas.',
     keywords: [
-      'herramientas desarrollador gratis', 'toolkit desarrollador online', 'JSON formatter online',
-      'codificador Base64 gratis', 'espacio trabajo desarrollador', 'herramientas código online',
-      'generador hash online', 'herramientas productividad desarrollador',
-      'herramientas online gratis', 'herramientas desarrollador navegador',
+      'herramientas desarrollador gratis',
+      'toolkit desarrollador online',
+      'JSON formatter online',
+      'codificador Base64 gratis',
+      'espacio trabajo desarrollador',
+      'herramientas código online',
+      'generador hash online',
+      'herramientas productividad desarrollador',
+      'herramientas online gratis',
+      'herramientas desarrollador navegador',
     ],
   },
   fr: {
@@ -66,10 +85,16 @@ const localeMeta: Record<
     twitterDescription:
       '70+ outils gratuits pour développeurs. Sans inscription, sans suivi — que des outils.',
     keywords: [
-      'outils développeur gratuits', 'toolkit développeur en ligne', 'JSON formatter en ligne',
-      'encodeur Base64 gratuit', 'espace travail développeur', 'outils code en ligne',
-      'générateur hash en ligne', 'outils productivité développeur',
-      'outils en ligne gratuits', 'outils développeur navigateur',
+      'outils développeur gratuits',
+      'toolkit développeur en ligne',
+      'JSON formatter en ligne',
+      'encodeur Base64 gratuit',
+      'espace travail développeur',
+      'outils code en ligne',
+      'générateur hash en ligne',
+      'outils productivité développeur',
+      'outils en ligne gratuits',
+      'outils développeur navigateur',
     ],
   },
   de: {
@@ -82,10 +107,16 @@ const localeMeta: Record<
     twitterDescription:
       '70+ kostenlose Entwickler-Tools in einem privaten Workspace. Keine Registrierung, kein Tracking.',
     keywords: [
-      'Entwickler-Tools kostenlos', 'Entwickler-Toolkit online', 'JSON Formatter online',
-      'Base64 Encoder kostenlos', 'Entwickler Workspace', 'Code-Tools online',
-      'Hash-Generator online', 'Entwickler Produktivitäts-Tools',
-      'kostenlose Online-Tools', 'Browser-basierte Entwickler-Tools',
+      'Entwickler-Tools kostenlos',
+      'Entwickler-Toolkit online',
+      'JSON Formatter online',
+      'Base64 Encoder kostenlos',
+      'Entwickler Workspace',
+      'Code-Tools online',
+      'Hash-Generator online',
+      'Entwickler Produktivitäts-Tools',
+      'kostenlose Online-Tools',
+      'Browser-basierte Entwickler-Tools',
     ],
   },
   pt: {
@@ -98,10 +129,16 @@ const localeMeta: Record<
     twitterDescription:
       '70+ ferramentas gratuitas para desenvolvedores. Sem cadastro, sem rastreamento — apenas ferramentas.',
     keywords: [
-      'ferramentas desenvolvedor grátis', 'toolkit desenvolvedor online', 'JSON formatter online',
-      'codificador Base64 grátis', 'espaço trabalho desenvolvedor', 'ferramentas código online',
-      'gerador hash online', 'ferramentas produtividade desenvolvedor',
-      'ferramentas online grátis', 'ferramentas desenvolvedor navegador',
+      'ferramentas desenvolvedor grátis',
+      'toolkit desenvolvedor online',
+      'JSON formatter online',
+      'codificador Base64 grátis',
+      'espaço trabalho desenvolvedor',
+      'ferramentas código online',
+      'gerador hash online',
+      'ferramentas produtividade desenvolvedor',
+      'ferramentas online grátis',
+      'ferramentas desenvolvedor navegador',
     ],
   },
 };
@@ -117,10 +154,16 @@ const enMeta = {
   twitterDescription:
     '70+ free developer tools in one private workspace. No signup, no tracking — just tools.',
   keywords: [
-    'free developer tools', 'online developer toolkit', 'JSON formatter online',
-    'Base64 encoder free', 'developer workspace', 'code tools collection',
-    'hash generator online', 'developer productivity tools',
-    'free online tools', 'browser-based developer tools',
+    'free developer tools',
+    'online developer toolkit',
+    'JSON formatter online',
+    'Base64 encoder free',
+    'developer workspace',
+    'code tools collection',
+    'hash generator online',
+    'developer productivity tools',
+    'free online tools',
+    'browser-based developer tools',
   ],
 };
 
@@ -159,8 +202,9 @@ export async function generateMetadata({
       description: meta.twitterDescription,
       images: ['https://toolslab.dev/og-image.jpg'],
     },
+    // Personal workspace (favourites, history): no static content to index
     robots: {
-      index: true,
+      index: false,
       follow: true,
     },
     alternates: {
