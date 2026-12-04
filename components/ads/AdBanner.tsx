@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { ADS_ENABLED, ADSENSE_CLIENT } from '@/lib/ads/config';
 
 declare global {
   interface Window {
@@ -8,8 +9,6 @@ declare global {
   }
 }
 
-const ADS_ENABLED = process.env.NEXT_PUBLIC_ENABLE_ADS === 'true';
-const ADSENSE_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
 // Show grey placeholders in dev so ad positions are visible without real ads.
 const SHOW_PLACEHOLDER =
   process.env.NODE_ENV !== 'production' &&
