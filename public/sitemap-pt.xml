@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://toolslab.dev/pt</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev"/>
@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools"/>
@@ -107,7 +107,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/json-formatter</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/json-formatter"/>
@@ -120,7 +120,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/csv-to-json</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/csv-to-json"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/json-to-csv</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/json-to-csv"/>
@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/sql-formatter</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/sql-formatter"/>
@@ -159,7 +159,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/xml-formatter</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/xml-formatter"/>
@@ -172,7 +172,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/xml-to-json-converter</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/xml-to-json-converter"/>
@@ -185,7 +185,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/base64-encode</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/base64-encode"/>
@@ -198,7 +198,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/url-encode</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/url-encode"/>
@@ -211,7 +211,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/html-encode-decode</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/html-encode-decode"/>
@@ -224,7 +224,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/hash-generator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/hash-generator"/>
@@ -237,7 +237,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/jwt-decoder</loc>
-    <lastmod>2026-04-17</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/jwt-decoder"/>
@@ -250,7 +250,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/bcrypt-hash-generator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/bcrypt-hash-generator"/>
@@ -263,7 +263,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/rot13-caesar-cipher</loc>
-    <lastmod>2026-04-18</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/rot13-caesar-cipher"/>
@@ -276,7 +276,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/base64-to-pdf</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/base64-to-pdf"/>
@@ -289,7 +289,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/base64-to-gif</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/base64-to-gif"/>
@@ -302,7 +302,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/base64-to-png</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/base64-to-png"/>
@@ -315,7 +315,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/base64-to-jpg</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/base64-to-jpg"/>
@@ -328,7 +328,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/base64-to-webp</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/base64-to-webp"/>
@@ -341,7 +341,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/excel-filter</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/excel-filter"/>
@@ -354,7 +354,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/instagram-font-generator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/instagram-font-generator"/>
@@ -367,7 +367,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/linkedin-post-formatter</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/linkedin-post-formatter"/>
@@ -380,7 +380,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/text-diff</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/text-diff"/>
@@ -393,7 +393,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/markdown-preview</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/markdown-preview"/>
@@ -406,7 +406,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/regex-tester</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/regex-tester"/>
@@ -419,7 +419,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/uuid-generator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/uuid-generator"/>
@@ -432,7 +432,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/password-generator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/password-generator"/>
@@ -445,7 +445,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/qr-generator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/qr-generator"/>
@@ -458,7 +458,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/barcode-generator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/barcode-generator"/>
@@ -471,7 +471,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/color-picker</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/color-picker"/>
@@ -484,7 +484,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/color-format-converter</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/color-format-converter"/>
@@ -497,7 +497,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/image-resizer</loc>
-    <lastmod>2026-06-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/image-resizer"/>
@@ -510,7 +510,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/image-compressor</loc>
-    <lastmod>2026-06-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/image-compressor"/>
@@ -523,7 +523,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/heic-to-jpg</loc>
-    <lastmod>2026-06-21</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/heic-to-jpg"/>
@@ -536,7 +536,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/timezone-converter</loc>
-    <lastmod>2026-06-21</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/timezone-converter"/>
@@ -549,7 +549,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/json-repair</loc>
-    <lastmod>2026-06-21</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/json-repair"/>
@@ -562,7 +562,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/json-schema-generator</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/json-schema-generator"/>
@@ -575,7 +575,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/svg-optimizer</loc>
-    <lastmod>2026-06-21</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/svg-optimizer"/>
@@ -588,7 +588,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/exif-viewer</loc>
-    <lastmod>2026-06-22</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/exif-viewer"/>
@@ -601,7 +601,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/env-to-json</loc>
-    <lastmod>2026-06-22</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/env-to-json"/>
@@ -614,7 +614,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/llms-txt-generator</loc>
-    <lastmod>2026-06-22</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/llms-txt-generator"/>
@@ -627,7 +627,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/favicon-generator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/favicon-generator"/>
@@ -640,7 +640,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/gradient-generator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/gradient-generator"/>
@@ -653,7 +653,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/css-box-shadow-generator</loc>
-    <lastmod>2026-06-19</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/css-box-shadow-generator"/>
@@ -666,7 +666,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/json-validator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/json-validator"/>
@@ -679,7 +679,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/crontab-builder</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/crontab-builder"/>
@@ -692,7 +692,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/list-compare</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/list-compare"/>
@@ -705,7 +705,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/curl-to-code</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/curl-to-code"/>
@@ -718,7 +718,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/curl-to-ruby</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/curl-to-ruby"/>
@@ -731,7 +731,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/curl-to-httpie</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/curl-to-httpie"/>
@@ -744,7 +744,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/curl-to-java</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/curl-to-java"/>
@@ -757,7 +757,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/curl-to-csharp</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/curl-to-csharp"/>
@@ -770,7 +770,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/curl-to-axios</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/curl-to-axios"/>
@@ -783,7 +783,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/curl-to-httpx</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/curl-to-httpx"/>
@@ -796,7 +796,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/curl-to-go</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/curl-to-go"/>
@@ -809,7 +809,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/curl-to-php</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/curl-to-php"/>
@@ -822,7 +822,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/json-to-typescript</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/json-to-typescript"/>
@@ -835,7 +835,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/css-minifier</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/css-minifier"/>
@@ -848,7 +848,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/js-minifier</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/js-minifier"/>
@@ -861,7 +861,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/yaml-json-converter</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/yaml-json-converter"/>
@@ -874,7 +874,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/yaml-validator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/yaml-validator"/>
@@ -887,7 +887,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/unix-timestamp-converter</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/unix-timestamp-converter"/>
@@ -900,7 +900,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/eml-to-html</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/eml-to-html"/>
@@ -913,7 +913,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/ai-prompt-token-counter</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/ai-prompt-token-counter"/>
@@ -926,7 +926,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/pdf-to-word</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/pdf-to-word"/>
@@ -939,7 +939,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/pdf-to-jpg</loc>
-    <lastmod>2026-06-19</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/pdf-to-jpg"/>
@@ -952,7 +952,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/merge-pdf</loc>
-    <lastmod>2026-06-19</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/merge-pdf"/>
@@ -965,7 +965,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/pdf-compressor</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/pdf-compressor"/>
@@ -978,7 +978,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/split-pdf</loc>
-    <lastmod>2026-06-19</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/split-pdf"/>
@@ -991,7 +991,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/image-to-pdf</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/image-to-pdf"/>
@@ -1004,7 +1004,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/jpg-to-pdf</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/jpg-to-pdf"/>
@@ -1017,7 +1017,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/png-to-pdf</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/png-to-pdf"/>
@@ -1030,7 +1030,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/gif-to-pdf</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/gif-to-pdf"/>
@@ -1043,7 +1043,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/whatsapp-link-generator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/whatsapp-link-generator"/>
@@ -1056,7 +1056,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/utm-builder</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/utm-builder"/>
@@ -1069,7 +1069,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/youtube-timestamp-generator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/youtube-timestamp-generator"/>
@@ -1082,7 +1082,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/chmod-calculator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/chmod-calculator"/>
@@ -1095,7 +1095,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/htaccess-generator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/htaccess-generator"/>
@@ -1108,7 +1108,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/lorem-ipsum-generator</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/lorem-ipsum-generator"/>
@@ -1121,7 +1121,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/string-case-converter</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/string-case-converter"/>
@@ -1134,7 +1134,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/word-counter</loc>
-    <lastmod>2026-06-19</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/word-counter"/>
@@ -1147,7 +1147,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/binary-to-text</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/binary-to-text"/>
@@ -1160,7 +1160,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/number-base-converter</loc>
-    <lastmod>2026-06-19</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/number-base-converter"/>
@@ -1173,7 +1173,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/js-object-to-json</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/js-object-to-json"/>
@@ -1186,7 +1186,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/html-to-markdown</loc>
-    <lastmod>2026-03-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/html-to-markdown"/>
@@ -1199,7 +1199,7 @@
   </url>
   <url>
     <loc>https://toolslab.dev/pt/tools/markdown-table-generator</loc>
-    <lastmod>2026-05-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/tools/markdown-table-generator"/>
