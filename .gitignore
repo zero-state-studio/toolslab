@@ -267,3 +267,6 @@ data/admin.db-wal
 data/admin.db-shm
 # graphify knowledge-graph output (local-only, regenerable)
 graphify-out/
+
+# Search Console exports (private analytics data)
+gsc-export/
