@@ -39,13 +39,6 @@ export class SchemaFactory {
             priceCurrency: 'USD',
             availability: 'https://schema.org/InStock',
           },
-          aggregateRating: {
-            '@type': 'AggregateRating',
-            ratingValue: '4.8',
-            ratingCount: Math.floor(Math.random() * 200 + 50),
-            bestRating: '5',
-            worstRating: '1',
-          },
           author: {
             '@type': 'Organization',
             '@id': `${this.baseUrl}#organization`,

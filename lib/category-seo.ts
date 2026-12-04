@@ -107,11 +107,6 @@ export function generateCategoryStructuredData(category: CategorySEO) {
       price: '0',
       priceCurrency: 'USD',
     },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      ratingCount: Math.floor(Math.random() * 500) + 1000,
-    },
   };
 }
 

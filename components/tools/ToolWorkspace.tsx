@@ -23,6 +23,7 @@ import { Suspense } from 'react';
 import dynamic from 'next/dynamic';
 import { isLazyLoadingSupported } from './LazyToolLoader';
 import { useToolChaining } from '@/lib/hooks/useToolChaining';
+import { useDeferredSearchParams } from '@/components/common/SearchParamsBridge';
 import LazyToolLoader from './LazyToolLoader';
 
 const ToolChainSuggestions = dynamic(() => import('./ToolChainSuggestions'), {
@@ -80,10 +81,14 @@ export default function ToolWorkspace({
   // Tool-specific options
   const [toolOptions, setToolOptions] = useState<any>({});
 
+  const { searchParams, bridge: searchParamsBridge } =
+    useDeferredSearchParams();
+
   // Initialize tool chaining
   const { chainedData, processOutput, chainContext, setProcessing } =
     useToolChaining({
       toolSlug: tool.slug,
+      searchParams,
       onDataReceived: (data) => {
         setInput(data);
       },
@@ -260,15 +265,18 @@ export default function ToolWorkspace({
   // Check if tool supports lazy loading and render with LazyToolLoader
   if (isLazyLoadingSupported(tool.slug)) {
     return (
-      <LazyToolLoader
-        toolId={tool.slug}
-        categoryColor={categoryColor}
-        initialInput={initialInput}
-        onInputChange={setInput}
-        onOutputChange={setOutput}
-        locale={locale}
-        dictionary={dictionary}
-      />
+      <>
+        {searchParamsBridge}
+        <LazyToolLoader
+          toolId={tool.slug}
+          categoryColor={categoryColor}
+          initialInput={initialInput}
+          onInputChange={setInput}
+          onOutputChange={setOutput}
+          locale={locale}
+          dictionary={dictionary}
+        />
+      </>
     );
   }
 
@@ -277,6 +285,7 @@ export default function ToolWorkspace({
     <div
       className={`flex h-full flex-col overflow-hidden ${isLabMode ? '' : 'rounded-xl border border-gray-200'} bg-white transition-all dark:border-white/[0.08] dark:bg-card ${isFullscreen ? 'fixed inset-4 z-50' : ''}`}
     >
+      {searchParamsBridge}
       {/* Tool Header Bar */}
       {!isLabMode && (
         <div className="flex items-center justify-between border-b border-gray-200 px-4 py-2.5 dark:border-gray-700">
