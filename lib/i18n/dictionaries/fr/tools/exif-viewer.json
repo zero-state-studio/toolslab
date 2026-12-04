@@ -17,7 +17,7 @@
   "onlyImage": "Seuls les fichiers image sont pris en charge",
   "fields": "champs",
   "meta": {
-    "title": "Visionneuse et Suppression EXIF - Voir & Effacer Métadonnées Photo | ToolsLab",
+    "title": "Visionneuse EXIF - Voir et Supprimer les Métadonnées Photo",
     "description": "Affichez les métadonnées EXIF et supprimez-les des photos en ligne gratuitement. Voyez appareil, date et GPS, puis effacez-les pour la vie privée — dans le navigateur, sans envoi, sans inscription."
   },
   "tagline": "Affichez les métadonnées EXIF des photos et supprimez GPS et données d'appareil pour la confidentialité",

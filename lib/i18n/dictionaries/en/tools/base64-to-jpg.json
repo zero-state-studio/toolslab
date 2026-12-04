@@ -3,8 +3,8 @@
   "description": "Convert Base64 strings to JPG/JPEG images",
   "placeholder": "Paste Base64 encoded JPEG string here...",
   "meta": {
-    "title": "Base64 to JPG Converter - Decode & Preview JPEG Free",
-    "description": "Convert Base64 to JPG/JPEG online free with instant preview and quality estimation. Decode images in your browser — no signup or upload required. Fast."
+    "title": "Base64 to JPG - Decode & Download JPEG Online",
+    "description": "Convert Base64 to JPG/JPEG online free: paste the string, preview the image and download it. Runs in your browser, no signup and nothing is uploaded."
   },
   "tagline": "Convert Base64 data to JPG/JPEG images instantly with preview",
   "pageDescription": "Convert Base64-encoded data to JPG/JPEG images with instant download and preview — no signup or registration required. Perfect for developers working with image APIs, email attachments and data processing workflows. Supports JPEG quality estimation and metadata extraction. Secure browser-based conversion without server uploads. Validate Base64 input, preview JPEG images, view image dimensions and quality information, and download converted files directly to your device.",

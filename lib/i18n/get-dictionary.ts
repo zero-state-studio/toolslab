@@ -77,7 +77,13 @@ class ServerDictionaryLoader extends BaseDictionaryLoader {
               `./dictionaries/${locale}/${section}.json`
             ).then((module) => module.default);
 
-            Object.assign(dictionary, sectionData);
+            // toolsPage.json has no wrapping key, unlike the other section
+            // files. Spreading it lost the `toolsPage` key its consumer reads,
+            // so the localized tools hub fell back to hardcoded English.
+            Object.assign(
+              dictionary,
+              section === 'toolsPage' ? { toolsPage: sectionData } : sectionData
+            );
           } catch (sectionError) {
             console.warn(
               `Section "${section}" not found for locale "${locale}", skipping`

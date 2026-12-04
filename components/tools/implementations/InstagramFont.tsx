@@ -211,6 +211,22 @@ function getTranslations(locale?: string, dictionaryUi?: Record<string, string>,
   };
 }
 
+// Shown (and server-rendered) before the user types anything, so every style is
+// visible and copyable on arrival instead of an empty "type above" box.
+const SAMPLE_TEXT: Record<string, string> = {
+  en: 'Instagram Fonts',
+  it: 'Font Instagram',
+  es: 'Fuentes Instagram',
+  fr: 'Polices Instagram',
+  de: 'Instagram Schriften',
+  pt: 'Fontes Instagram',
+};
+
+function stylesFor(text: string) {
+  const result = generateInstagramFonts(text);
+  return result.success ? result.styles : [];
+}
+
 export default function InstagramFont({ categoryColor, locale, dictionary }: InstagramFontProps) {
   const toolDict = dictionary?.tools?.['instagram-font-generator'];
   const t = useMemo(
@@ -218,6 +234,7 @@ export default function InstagramFont({ categoryColor, locale, dictionary }: Ins
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [locale, toolDict]
   );
+  const sampleText = SAMPLE_TEXT[locale ?? 'en'] ?? SAMPLE_TEXT.en;
   const [input, setInput] = useState('');
   const [generatedStyles, setGeneratedStyles] = useState<
     Array<{
@@ -226,7 +243,7 @@ export default function InstagramFont({ categoryColor, locale, dictionary }: Ins
       text: string;
       compatibility: FontStyle['compatibility'];
     }>
-  >([]);
+  >(() => stylesFor(sampleText));
   const [searchFilter, setSearchFilter] = useState('');
   const [copiedStyleId, setCopiedStyleId] = useState<string | null>(null);
   const [showAllStyles, setShowAllStyles] = useState(false);
@@ -315,16 +332,11 @@ export default function InstagramFont({ categoryColor, locale, dictionary }: Ins
 
   // Generate styles when debounced input changes
   useEffect(() => {
-    if (!debouncedInput.trim()) {
-      setGeneratedStyles([]);
-      return;
-    }
-
-    const result = generateInstagramFonts(debouncedInput);
-    if (result.success) {
-      setGeneratedStyles(result.styles);
-    }
-  }, [debouncedInput]);
+    // Empty input falls back to the sample text rather than an empty list
+    setGeneratedStyles(
+      stylesFor(debouncedInput.trim() ? debouncedInput : sampleText)
+    );
+  }, [debouncedInput, sampleText]);
 
   // Track generation (called explicitly by user actions)
   const trackGeneration = () => {

@@ -1,4 +1,6 @@
 import { Metadata } from 'next';
+import { generateHreflangAlternates } from '@/lib/seo/hreflang-utils';
+import { getLocalizedPath } from '@/lib/i18n/helpers';
 import { Shield, Heart, Lock, Monitor, Globe, Coffee } from 'lucide-react';
 import { getDictionary } from '@/lib/i18n/get-dictionary';
 import { Locale, locales } from '@/lib/i18n/config';
@@ -24,6 +26,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: meta.title || 'Privacy Policy - ToolsLab',
     description: meta.description || 'Privacy policy for ToolsLab.',
+    alternates: {
+      canonical: `https://toolslab.dev${getLocalizedPath('/privacy', params.locale)}`,
+      languages: generateHreflangAlternates({ pageType: 'static', path: 'privacy' }),
+    },
     keywords: [
       'privacy policy',
       'data protection',

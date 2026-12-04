@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { generateHreflangAlternates } from '@/lib/seo/hreflang-utils';
 import {
   FileText,
   Heart,
@@ -12,6 +13,10 @@ import {
 export const revalidate = false;
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://toolslab.dev/terms',
+    languages: generateHreflangAlternates({ pageType: 'static', path: 'terms' }),
+  },
   title: 'Terms of Service - ToolsLab | Free Developer Tools',
   description:
     'Terms of service for ToolsLab - 100% free developer tools with no registration required. Simple, fair terms for our community.',

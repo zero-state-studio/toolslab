@@ -3,11 +3,11 @@
   "description": "Gere fontes Unicode estilizadas para Instagram, WhatsApp e biografias de redes sociais",
   "placeholder": "Digite seu texto aqui... (ex: Seu Nome, Bio, Legenda)",
   "meta": {
-    "title": "Gerador Fontes Instagram - Grátis",
-    "description": "Gere fontes Unicode estilosas para biografias Instagram, status WhatsApp e redes sociais. Mais de 22 estilos com verificação de compatibilidade. Gratuito."
+    "title": "Fontes para Instagram: 50 letras para copiar e colar",
+    "description": "Fontes para Instagram grátis: escreva o texto e copie 50 estilos, entre cursiva, negrito, gótica e caracteres especiais. Para bio, nome e legendas. Sem app."
   },
   "tagline": "Crie estilos de texto Unicode atraentes para seus perfis e posts em redes sociais",
-  "pageDescription": "Gerador gratuito de fontes Instagram cria texto Unicode estiloso para redes sociais. Transforme texto simples em mais de 22 estilos de fonte únicos incluindo negrito, itálico, cursivo, monoespaçado e fontes decorativas. Recursos incluem contador de caracteres em tempo real para biografias Instagram (150 caracteres) e posts (2200 caracteres), verificador de compatibilidade de plataforma (Instagram, WhatsApp, Twitter, Facebook) e funcionalidade de cópia instantânea. Perfeito para criadores de conteúdo, influenciadores e profissionais de marketing que querem se destacar com texto chique em biografias, legendas e posts. Todas as fontes funcionam nativamente em plataformas sem instalação. Baseado em navegador com privacidade completa.",
+  "pageDescription": "Gerador gratuito de fontes Instagram cria texto Unicode estiloso para redes sociais. Transforme texto simples em mais de 50 estilos de fonte únicos incluindo negrito, itálico, cursivo, monoespaçado e fontes decorativas. Recursos incluem contador de caracteres em tempo real para biografias Instagram (150 caracteres) e posts (2200 caracteres), verificador de compatibilidade de plataforma (Instagram, WhatsApp, Twitter, Facebook) e funcionalidade de cópia instantânea. Perfeito para criadores de conteúdo, influenciadores e profissionais de marketing que querem se destacar com texto chique em biografias, legendas e posts. Todas as fontes funcionam nativamente em plataformas sem instalação. Baseado em navegador com privacidade completa.",
   "ui": {
     "toolTitle": "Gerador de Fontes Instagram",
     "yourText": "Seu texto",
@@ -41,7 +41,7 @@
       },
       {
         "title": "Navegue pelos estilos de fonte gerados",
-        "description": "Veja instantaneamente seu texto convertido em mais de 22 estilos de fonte diferentes. Cada estilo mostra ícones de compatibilidade de plataforma para Instagram, WhatsApp, Twitter e Facebook."
+        "description": "Veja instantaneamente seu texto convertido em mais de 50 estilos de fonte diferentes. Cada estilo mostra ícones de compatibilidade de plataforma para Instagram, WhatsApp, Twitter e Facebook."
       },
       {
         "title": "Filtre por plataforma ou pesquise",
@@ -53,7 +53,7 @@
       }
     ],
     "features": [
-      "Mais de 22 estilos de fonte Unicode únicos gerados instantaneamente",
+      "Mais de 50 estilos de fonte Unicode únicos gerados instantaneamente",
       "Contador de caracteres em tempo real para limites do Instagram",
       "Verificador de compatibilidade de plataforma (Instagram, WhatsApp, Twitter, Facebook)",
       "Pesquise e filtre fontes por nome ou plataforma",

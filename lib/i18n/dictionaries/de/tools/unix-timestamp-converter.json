@@ -77,7 +77,7 @@
     ]
   },
   "meta": {
-    "title": "Unix-Zeitstempel-Konverter - Epoch in Datum und Uhrzeit kostenlos umwandeln",
+    "title": "Unix-Zeitstempel umrechnen - Epoch in Datum & Uhrzeit",
     "description": "Unix-Zeitstempel kostenlos online in Datumsangaben umwandeln - keine Registrierung erforderlich. Unterstützt Sekunden, Millisekunden und Zeitzonen. Generiert Code-Beispiele für JavaScript, Python und PHP."
   },
   "tagline": "Unix-Zeitstempel in lesbare Datumsangaben mit Zeitzonen-Unterstützung umwandeln",

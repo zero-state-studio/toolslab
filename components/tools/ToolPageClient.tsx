@@ -39,7 +39,10 @@ import AdBanner from '@/components/ads/AdBanner';
 import { ToolIcon } from '@/components/ui/ToolIcon';
 import { getCategoryTheme, catColor } from '@/lib/categoryTheme';
 
-function getCategoryColor(category: string, mode: 'dark' | 'light' = 'dark'): string {
+function getCategoryColor(
+  category: string,
+  mode: 'dark' | 'light' = 'dark'
+): string {
   const theme = getCategoryTheme(category);
   return catColor(theme.hue, 'text', mode);
 }
@@ -141,18 +144,34 @@ export default function ToolPageClient({
       .slice(0, 4);
   }, [tool, relatedToolIds]);
 
-  // Memoize same-category tools
+  // Same-category tools, taken as a window that starts right after this tool in
+  // its category (wrapping around) and skips tools already shown as related.
+  // Taking the first six of the category instead gave every page the same six
+  // links, so tools further down the list had almost no internal links.
+  // Tools sharing this primary category come first, so each of them is linked
+  // from its neighbours; tools that only list it as a secondary category fill
+  // the remaining slots of small categories.
   const sameCategoryTools = useMemo(() => {
     if (!tool) return [];
-    return tools
-      .filter(
-        (t) =>
-          t.categories.includes(tool.categories[0]) &&
-          t.id !== tool.id &&
-          t.label !== 'coming-soon'
-      )
+    const primaryCategory = tool.categories[0];
+    const rotateAfterCurrent = (list: typeof tools) => {
+      const start = list.findIndex((t) => t.id === tool.id) + 1;
+      return [...list.slice(start), ...list.slice(0, start)];
+    };
+    const available = tools.filter((t) => t.label !== 'coming-soon');
+    const primary = available.filter(
+      (t) => t.categories[0] === primaryCategory
+    );
+    const secondary = available.filter(
+      (t) =>
+        t.categories[0] !== primaryCategory &&
+        t.categories.includes(primaryCategory)
+    );
+    const relatedIdSet = new Set(relatedTools.map((t) => t.id));
+    return [...rotateAfterCurrent(primary), ...secondary]
+      .filter((t) => t.id !== tool.id && !relatedIdSet.has(t.id))
       .slice(0, 6);
-  }, [tool]);
+  }, [tool, relatedTools]);
 
   // Memoize the tool prop object to prevent breaking ToolWorkspace memoization
   // Must be before early return to satisfy Rules of Hooks
@@ -355,7 +374,7 @@ export default function ToolPageClient({
             </div>
             <button
               onClick={handleShare}
-              className="hidden items-center gap-1.5 rounded-pg-btn border border-pg-border bg-pg-surface px-3 py-2 text-[13px] text-pg-muted transition-colors hover:border-pg-border-hi hover:text-pg-text sm:flex"
+              className="rounded-pg-btn hidden items-center gap-1.5 border border-pg-border bg-pg-surface px-3 py-2 text-[13px] text-pg-muted transition-colors hover:border-pg-border-hi hover:text-pg-text sm:flex"
             >
               <Share2 className="h-4 w-4" />
               <span className="hidden sm:inline">{t.share}</span>
@@ -438,7 +457,11 @@ export default function ToolPageClient({
                       className="mb-2 inline-block rounded-lg p-2"
                       style={{ backgroundColor: `${categoryColor}20` }}
                     >
-                      <ToolIcon id={relatedTool.id} className="h-5 w-5" style={{ color: categoryColor }} />
+                      <ToolIcon
+                        id={relatedTool.id}
+                        className="h-5 w-5"
+                        style={{ color: categoryColor }}
+                      />
                     </div>
                     <p className="text-sm font-medium text-slate-900 dark:text-white">
                       {toolT(relatedTool.id).title || relatedTool.name}
@@ -458,27 +481,33 @@ export default function ToolPageClient({
                     {t.sameCategoryTools}
                   </h3>
                   <div className="grid grid-cols-2 gap-4">
-                    {sameCategoryTools.map((categoryTool: (typeof tools)[0]) => (
-                      <Link
-                        key={categoryTool.id}
-                        href={createHref(`/tools/${categoryTool.id}`)}
-                        className="rounded-xl border border-gray-200 bg-white p-4 transition-all hover:shadow-lg dark:border-white/[0.08] dark:bg-card"
-                      >
-                        <div
-                          className="mb-2 inline-block rounded-lg p-2"
-                          style={{ backgroundColor: `${categoryColor}20` }}
+                    {sameCategoryTools.map(
+                      (categoryTool: (typeof tools)[0]) => (
+                        <Link
+                          key={categoryTool.id}
+                          href={createHref(`/tools/${categoryTool.id}`)}
+                          className="rounded-xl border border-gray-200 bg-white p-4 transition-all hover:shadow-lg dark:border-white/[0.08] dark:bg-card"
                         >
-                          <ToolIcon id={categoryTool.id} className="h-5 w-5" style={{ color: categoryColor }} />
-                        </div>
-                        <p className="text-sm font-medium text-slate-900 dark:text-white">
-                          {toolT(categoryTool.id).title || categoryTool.name}
-                        </p>
-                        <p className="mt-1 line-clamp-2 text-xs text-slate-500 dark:text-slate-400">
-                          {toolT(categoryTool.id).description ||
-                            categoryTool.description}
-                        </p>
-                      </Link>
-                    ))}
+                          <div
+                            className="mb-2 inline-block rounded-lg p-2"
+                            style={{ backgroundColor: `${categoryColor}20` }}
+                          >
+                            <ToolIcon
+                              id={categoryTool.id}
+                              className="h-5 w-5"
+                              style={{ color: categoryColor }}
+                            />
+                          </div>
+                          <p className="text-sm font-medium text-slate-900 dark:text-white">
+                            {toolT(categoryTool.id).title || categoryTool.name}
+                          </p>
+                          <p className="mt-1 line-clamp-2 text-xs text-slate-500 dark:text-slate-400">
+                            {toolT(categoryTool.id).description ||
+                              categoryTool.description}
+                          </p>
+                        </Link>
+                      )
+                    )}
                   </div>
                 </div>
               )}
@@ -513,32 +542,34 @@ export default function ToolPageClient({
                 {t.relatedTools}
               </h3>
               <div className="space-y-0">
-                {relatedTools.map((relatedTool: (typeof tools)[0], idx: number) => (
-                  <Link
-                    key={relatedTool.id}
-                    href={createHref(`/tools/${relatedTool.id}`)}
-                    className={`group flex items-center gap-2.5 py-2 ${idx !== relatedTools.length - 1 ? 'border-b border-pg-border' : ''}`}
-                  >
-                    <div
-                      className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-md"
-                      style={{
-                        background: `color-mix(in oklab, ${categoryColor} 20%, transparent)`,
-                        color: categoryColor,
-                      }}
+                {relatedTools.map(
+                  (relatedTool: (typeof tools)[0], idx: number) => (
+                    <Link
+                      key={relatedTool.id}
+                      href={createHref(`/tools/${relatedTool.id}`)}
+                      className={`group flex items-center gap-2.5 py-2 ${idx !== relatedTools.length - 1 ? 'border-b border-pg-border' : ''}`}
                     >
-                      <ToolIcon id={relatedTool.id} className="h-3.5 w-3.5" />
-                    </div>
-                    <div className="min-w-0 flex-1">
-                      <p className="truncate text-[12px] font-medium text-pg-text">
-                        {toolT(relatedTool.id).title || relatedTool.name}
-                      </p>
-                      <p className="truncate text-[11px] text-pg-dim">
-                        {toolT(relatedTool.id).description ||
-                          relatedTool.description}
-                      </p>
-                    </div>
-                  </Link>
-                ))}
+                      <div
+                        className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-md"
+                        style={{
+                          background: `color-mix(in oklab, ${categoryColor} 20%, transparent)`,
+                          color: categoryColor,
+                        }}
+                      >
+                        <ToolIcon id={relatedTool.id} className="h-3.5 w-3.5" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <p className="truncate text-[12px] font-medium text-pg-text">
+                          {toolT(relatedTool.id).title || relatedTool.name}
+                        </p>
+                        <p className="truncate text-[11px] text-pg-dim">
+                          {toolT(relatedTool.id).description ||
+                            relatedTool.description}
+                        </p>
+                      </div>
+                    </Link>
+                  )
+                )}
               </div>
             </div>
 
@@ -556,7 +587,9 @@ export default function ToolPageClient({
               }}
             >
               <div className="flex items-center gap-2.5">
-                <span className="text-xl transition-transform duration-200 group-hover:scale-110">☕</span>
+                <span className="text-xl transition-transform duration-200 group-hover:scale-110">
+                  ☕
+                </span>
                 <div className="flex-1">
                   <p className="text-[13px] font-semibold text-pg-text">
                     {t.donationEnjoying}
@@ -593,7 +626,10 @@ export default function ToolPageClient({
                             color: categoryColor,
                           }}
                         >
-                          <ToolIcon id={categoryTool.id} className="h-3.5 w-3.5" />
+                          <ToolIcon
+                            id={categoryTool.id}
+                            className="h-3.5 w-3.5"
+                          />
                         </div>
                         <div className="min-w-0 flex-1">
                           <p className="truncate text-[12px] font-medium text-pg-text">

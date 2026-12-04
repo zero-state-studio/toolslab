@@ -3,8 +3,8 @@
   "description": "Compara dos listas para encontrar diferencias, intersecciones y uniones",
   "placeholder": "Pega la primera lista...",
   "meta": {
-    "title": "Comparador de Listas - Online",
-    "description": "Compare dos listas online para encontrar diferencias, intersecciones y uniones. Ordene, elimine duplicados y exporte resultados. Herramienta de comparación."
+    "title": "Comparador de Listas - Comparar Dos Listas Online",
+    "description": "Compara dos listas online y ve las diferencias al instante: elementos solo en A, solo en B o en ambas. Ordena, quita duplicados y exporta. Gratis, sin registro."
   },
   "tagline": "Confronta liste multiple con diff avanzato e operazioni set",
   "pageDescription": "Strumento confronto liste professionale con operazioni set (unione, intersezione, differenza), matching fuzzy e formati output developer-friendly. Confronta fino a 10 liste simultaneamente con algoritmi intelligenti per dipendenze pacchetti, file git, endpoint API e analisi dati. Funzionalità diagrammi Venn, matching regex, rilevamento duplicati ed export JSON, CSV, SQL. Perfetto per sviluppatori, data analyst e amministratori sistema che gestiscono liste, array e dataset.",
