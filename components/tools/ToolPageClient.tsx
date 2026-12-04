@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useMemo } from 'react';
 import Link from 'next/link';
-import { useSearchParams } from 'next/navigation';
+import { useDeferredSearchParams } from '@/components/common/SearchParamsBridge';
 import { useTheme } from 'next-themes';
 import { useLocalizedRouter } from '@/hooks/useLocalizedRouter';
 import {
@@ -79,7 +79,11 @@ export default function ToolPageClient({
   toolTranslations,
   relatedToolIds,
 }: ToolPageClientProps) {
-  const searchParams = useSearchParams();
+  // Not useSearchParams(): on this statically prerendered page it would drop
+  // the whole page (h1, description, instructions) from the server HTML.
+  const { searchParams, bridge: searchParamsBridge } =
+    useDeferredSearchParams();
+  const searchParamsReady = searchParams !== null;
   // resolvedTheme, not theme: with theme === 'system' the raw value never
   // equals 'light', which selected the bright dark-mode palette on light pages
   const { resolvedTheme } = useTheme();
@@ -98,8 +102,9 @@ export default function ToolPageClient({
     // Simulate usage count
     setUsageCount(Math.floor(Math.random() * 5000) + 1000);
 
-    // Track tool page view
-    if (toolId) {
+    // Track tool page view (once the query string is known, so
+    // has_initial_input is accurate and the event fires a single time)
+    if (toolId && searchParamsReady) {
       const toolDef = getToolById(toolId);
       trackEngagement('tool-page-viewed', {
         tool: toolId,
@@ -108,7 +113,7 @@ export default function ToolPageClient({
         // Note: referrer, url, userLevel, utm_* are auto-added by EventNormalizer
       });
     }
-  }, [toolId, initialInput]);
+  }, [toolId, initialInput, searchParamsReady]);
 
   const tool = getToolById(toolId);
 
@@ -245,6 +250,7 @@ export default function ToolPageClient({
 
   return (
     <div className="relative min-h-screen bg-background">
+      {searchParamsBridge}
       {/* Grid pattern */}
       <div
         className="fixed inset-0 opacity-50"
