@@ -1,3 +1,4 @@
+import { fitTitle } from '@/lib/seo/fit-title';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Suspense } from 'react';
@@ -161,7 +162,7 @@ export async function generateMetadata({
     toolDict?.meta?.description || toolDict?.description || tool.description;
 
   return {
-    title: metaTitle,
+    title: fitTitle(metaTitle),
     description: metaDescription,
     keywords: keywords.join(', '),
     openGraph: {

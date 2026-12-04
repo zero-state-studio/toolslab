@@ -3,7 +3,7 @@
   "description": "JSON-Syntax und -Struktur validieren",
   "placeholder": "JSON zum Validieren einfügen...",
   "meta": {
-    "title": "JSON-Validator - Syntaxprüfung und Schema-Validierung kostenlos",
+    "title": "JSON-Validator - Syntax und Schema online prüfen",
     "description": "JSON online kostenlos validieren — Syntaxprüfung mit Schema-Unterstützung (Draft 7/2019-09), detaillierte Fehlermeldungen und Zeilennummern. Ohne Anmeldung. Sofortiger JSON-Validator."
   },
   "tagline": "JSON validieren mit erweiterter Schema-Unterstützung und Fehlererkennung",

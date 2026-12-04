@@ -41,7 +41,6 @@ export function getStaticPages(): SitemapPage[] {
     { path: '/', changefreq: 'daily', priority: 1.0 },
     { path: '/tools', changefreq: 'daily', priority: 0.9 },
     { path: '/categories', changefreq: 'weekly', priority: 0.8 },
-    { path: '/lab', changefreq: 'monthly', priority: 0.6 },
     { path: '/about', changefreq: 'monthly', priority: 0.5 },
     { path: '/privacy', changefreq: 'yearly', priority: 0.3 },
     { path: '/terms', changefreq: 'yearly', priority: 0.3 },

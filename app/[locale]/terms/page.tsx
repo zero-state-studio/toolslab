@@ -1,4 +1,6 @@
 import { Metadata } from 'next';
+import { generateHreflangAlternates } from '@/lib/seo/hreflang-utils';
+import { getLocalizedPath } from '@/lib/i18n/helpers';
 import {
   FileText,
   Heart,
@@ -32,6 +34,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: meta.title || 'Terms of Service - ToolsLab',
     description: meta.description || 'Terms of service for ToolsLab.',
+    alternates: {
+      canonical: `https://toolslab.dev${getLocalizedPath('/terms', params.locale)}`,
+      languages: generateHreflangAlternates({ pageType: 'static', path: 'terms' }),
+    },
     keywords: [
       'terms of service',
       'developer tools',

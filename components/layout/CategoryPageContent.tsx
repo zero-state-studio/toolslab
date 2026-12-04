@@ -9,7 +9,6 @@ import {
 } from '@/lib/category-seo';
 import { trackEngagement } from '@/lib/analytics';
 import { ChevronRight, ArrowRight, Star, Search } from 'lucide-react';
-import Script from 'next/script';
 import {
   getCategoryTheme,
   catChipVars,
@@ -90,7 +89,7 @@ export default function CategoryPageContent({
   return (
     <>
       {structuredData && (
-        <Script
+        <script
           id="category-structured-data"
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}

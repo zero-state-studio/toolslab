@@ -41,19 +41,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toolslab.dev/categories"/>
   </url>
   <url>
-    <loc>https://toolslab.dev/de/lab</loc>
-    <lastmod>2026-03-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://toolslab.dev/lab"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://toolslab.dev/it/lab"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://toolslab.dev/es/lab"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://toolslab.dev/fr/lab"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://toolslab.dev/de/lab"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://toolslab.dev/pt/lab"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://toolslab.dev/lab"/>
-  </url>
-  <url>
     <loc>https://toolslab.dev/de/about</loc>
     <lastmod>2026-03-02</lastmod>
     <changefreq>monthly</changefreq>
