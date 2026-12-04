@@ -1,7 +1,7 @@
 'use client';
 
-import { useEffect, useCallback } from 'react';
-import { useSearchParams, useRouter } from 'next/navigation';
+import { useEffect, useCallback, useRef } from 'react';
+import { useRouter } from 'next/navigation';
 import {
   useToolChainStore,
   ChainStep,
@@ -11,16 +11,22 @@ import { tools } from '@/lib/tools';
 
 export interface UseToolChainingOptions {
   toolSlug: string;
+  /**
+   * Current query params, or null while not known yet (prerender / before
+   * hydration). Passed in rather than read with useSearchParams(), which would
+   * bail the statically prerendered tool page out to client-side rendering.
+   */
+  searchParams: URLSearchParams | null;
   onDataReceived?: (data: string) => void;
   onChainStepAdded?: (step: ChainStep) => void;
 }
 
 export function useToolChaining({
   toolSlug,
+  searchParams,
   onDataReceived,
   onChainStepAdded,
 }: UseToolChainingOptions) {
-  const searchParams = useSearchParams();
   const router = useRouter();
   const { handleKeyDown } = useKeyboardShortcuts();
 
@@ -37,28 +43,34 @@ export function useToolChaining({
 
   const currentTool = tools.find((tool) => tool.id === toolSlug);
 
+  // Callers pass an inline callback: keep the latest one in a ref so the effect
+  // below doesn't re-run (and re-write the store) on every render — with
+  // ?input= in the URL that looped until React threw "Maximum update depth".
+  const onDataReceivedRef = useRef(onDataReceived);
+  useEffect(() => {
+    onDataReceivedRef.current = onDataReceived;
+  });
+
   // Initialize with URL parameters or chained data
   useEffect(() => {
+    if (!searchParams) return;
+
     const inputParam = searchParams.get('input');
     const chainIdParam = searchParams.get('chainId');
 
     if (inputParam) {
       // Data passed via URL parameters
-      if (onDataReceived) {
-        onDataReceived(inputParam);
-      }
+      onDataReceivedRef.current?.(inputParam);
 
       // If this is a new chain step (has chainId), don't clear the chained data
-      if (!chainIdParam) {
+      if (!chainIdParam && chainedData !== inputParam) {
         setChainedData(inputParam);
       }
     } else if (chainedData) {
       // Data from tool chaining
-      if (onDataReceived) {
-        onDataReceived(chainedData);
-      }
+      onDataReceivedRef.current?.(chainedData);
     }
-  }, [searchParams, chainedData, onDataReceived, setChainedData]);
+  }, [searchParams, chainedData, setChainedData]);
 
   // Set up keyboard shortcuts
   useEffect(() => {

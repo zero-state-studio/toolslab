@@ -1,7 +1,7 @@
 'use client';
 
-import { useState, useEffect, useMemo } from 'react';
-import { useSearchParams } from 'next/navigation';
+import { useState, useMemo } from 'react';
+import { useDeferredSearchParams } from '@/components/common/SearchParamsBridge';
 import { useLocalizedRouter } from '@/hooks/useLocalizedRouter';
 import { useDictionary } from '@/hooks/useDictionary';
 import Link from 'next/link';
@@ -85,7 +85,10 @@ export default function ToolsHubContent({
   locale,
   dictionary: propDictionary,
 }: ToolsHubContentProps = {}) {
-  const searchParams = useSearchParams();
+  // Not useSearchParams(): it would drop the whole tool list from the
+  // statically prerendered HTML. Filters apply right after hydration.
+  const { searchParams, bridge: searchParamsBridge } =
+    useDeferredSearchParams();
   const { replace, createHref } = useLocalizedRouter();
   const { dictionary: hookDictionary } = useDictionary();
 
@@ -127,10 +130,6 @@ export default function ToolsHubContent({
   const sort = (searchParams?.get('sort') as SortOption) || 'popular';
 
   const [viewMode, setViewMode] = useState<ViewMode>('grid');
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => { setMounted(true); }, []);
-
   const filteredTools = useMemo(() => {
     let result = [...tools];
 
@@ -186,32 +185,9 @@ export default function ToolsHubContent({
 
   const activeCategory = categories.find((c) => c.id === categoryFilter);
 
-  // Skeleton on SSR
-  if (!mounted) {
-    return (
-      <div className="min-h-screen bg-background">
-        <div className="animate-pulse">
-          <div className="py-14">
-            <div className="mx-auto max-w-7xl px-4 text-center">
-              <div className="mx-auto mb-4 h-6 w-48 rounded-full bg-slate-200 dark:bg-white/[0.06]" />
-              <div className="mx-auto mb-6 h-12 w-80 rounded-xl bg-slate-200 dark:bg-white/[0.06]" />
-              <div className="mx-auto h-14 max-w-xl rounded-xl bg-slate-200 dark:bg-white/[0.06]" />
-            </div>
-          </div>
-          <div className="mx-auto max-w-7xl px-4 pb-16">
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {[...Array(6)].map((_, i) => (
-                <div key={i} className="h-40 rounded-2xl bg-slate-200 dark:bg-white/[0.04]" />
-              ))}
-            </div>
-          </div>
-        </div>
-      </div>
-    );
-  }
-
   return (
     <div className="min-h-screen bg-background">
+      {searchParamsBridge}
       {/* Subtle grid pattern */}
       <div
         className="fixed inset-0 opacity-50"

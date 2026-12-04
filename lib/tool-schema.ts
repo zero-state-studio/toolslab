@@ -60,13 +60,6 @@ export async function generateToolSchema(toolId: string, locale: Locale = 'en') 
           priceCurrency: 'USD',
           availability: 'https://schema.org/InStock',
         },
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: '4.8',
-          ratingCount: generateDeterministicRatingCount(toolId),
-          bestRating: '5',
-          worstRating: '1',
-        },
         author: {
           '@type': 'Organization',
           '@id': `${baseUrl}#organization`,
@@ -153,19 +146,6 @@ export async function generateToolSchema(toolId: string, locale: Locale = 'en') 
       },
     ],
   };
-}
-
-// Generate deterministic rating count based on tool ID to avoid hydration mismatch
-function generateDeterministicRatingCount(toolId: string): number {
-  // Simple hash function to generate consistent pseudo-random number
-  let hash = 0;
-  for (let i = 0; i < toolId.length; i++) {
-    const char = toolId.charCodeAt(i);
-    hash = (hash << 5) - hash + char;
-    hash = hash & hash; // Convert to 32bit integer
-  }
-  // Generate number between 150-850 based on hash
-  return Math.abs(hash % 700) + 150;
 }
 
 function formatCategoryName(slug: string): string {
