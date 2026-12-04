@@ -1,9 +1,14 @@
 import { Metadata } from 'next';
+import { generateHreflangAlternates } from '@/lib/seo/hreflang-utils';
 import { Shield, Heart, Lock, Monitor, Globe, Coffee } from 'lucide-react';
 
 export const revalidate = false;
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://toolslab.dev/privacy',
+    languages: generateHreflangAlternates({ pageType: 'static', path: 'privacy' }),
+  },
   title: 'Privacy Policy - ToolsLab | Your Data Stays Yours',
   description:
     'ToolsLab respects your privacy. No tracking, no accounts, no data collection. All processing happens locally in your browser.',

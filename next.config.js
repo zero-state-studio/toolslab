@@ -84,6 +84,10 @@ const nextConfig = {
         destination: 'https://toolslab.dev/:path*',
         permanent: true, // 301 redirect
       },
+      // English lives at the unprefixed URLs. /en/* used to be served as a
+      // duplicate copy of every page (canonicalised, but still crawled).
+      { source: '/en', destination: '/', permanent: true },
+      { source: '/en/:path*', destination: '/:path*', permanent: true },
       // Sitemap index legacy redirect
       {
         source: '/sitemap-index.xml',

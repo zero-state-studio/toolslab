@@ -4,10 +4,10 @@
   "placeholder": "Geben Sie Ihren Text hier ein... (z.B. Ihr Name, Bio, Bildunterschrift)",
   "meta": {
     "title": "Instagram-Schriftarten-Generator",
-    "description": "Stilvolle Unicode-Schriftarten für Instagram-Bios, WhatsApp-Status und Social Media erstellen. Über 22 Schriftstile mit Kompatibilitätsprüfung. Kostenlos."
+    "description": "Stilvolle Unicode-Schriftarten für Instagram-Bios, WhatsApp-Status und Social Media erstellen. Über 50 Schriftstile mit Kompatibilitätsprüfung. Kostenlos."
   },
   "tagline": "Erstellen Sie auffällige Unicode-Textstile für Ihre Social-Media-Profile und Posts",
-  "pageDescription": "Kostenloser Instagram-Schriftart-Generator erstellt stilvolle Unicode-Texte für Social Media. Verwandeln Sie einfachen Text in über 22 einzigartige Schriftstile einschließlich fett, kursiv, Schreibschrift, Monospace und dekorative Schriftarten. Funktionen: Echtzeit-Zeichenzähler für Instagram-Bios (150 Zeichen) und Posts (2200 Zeichen), Plattform-Kompatibilitäts-Prüfer (Instagram, WhatsApp, Twitter, Facebook) und sofortige Kopierfunktion. Perfekt für Content-Ersteller, Influencer und Marketer, die mit ausgefallenen Texten in Bios, Bildunterschriften und Posts herausstechen möchten. Alle Schriftarten funktionieren nativ plattformübergreifend ohne Installation. Browserbasiert mit vollständiger Privatsphäre.",
+  "pageDescription": "Kostenloser Instagram-Schriftart-Generator erstellt stilvolle Unicode-Texte für Social Media. Verwandeln Sie einfachen Text in über 50 einzigartige Schriftstile einschließlich fett, kursiv, Schreibschrift, Monospace und dekorative Schriftarten. Funktionen: Echtzeit-Zeichenzähler für Instagram-Bios (150 Zeichen) und Posts (2200 Zeichen), Plattform-Kompatibilitäts-Prüfer (Instagram, WhatsApp, Twitter, Facebook) und sofortige Kopierfunktion. Perfekt für Content-Ersteller, Influencer und Marketer, die mit ausgefallenen Texten in Bios, Bildunterschriften und Posts herausstechen möchten. Alle Schriftarten funktionieren nativ plattformübergreifend ohne Installation. Browserbasiert mit vollständiger Privatsphäre.",
   "ui": {
     "toolTitle": "Instagram Schriftarten-Generator",
     "yourText": "Dein Text",
@@ -41,7 +41,7 @@
       },
       {
         "title": "Generierte Schriftstile durchsuchen",
-        "description": "Sehen Sie Ihren Text sofort in über 22 verschiedene Schriftstile konvertiert. Jeder Stil zeigt Plattform-Kompatibilitäts-Icons für Instagram, WhatsApp, Twitter und Facebook."
+        "description": "Sehen Sie Ihren Text sofort in über 50 verschiedene Schriftstile konvertiert. Jeder Stil zeigt Plattform-Kompatibilitäts-Icons für Instagram, WhatsApp, Twitter und Facebook."
       },
       {
         "title": "Nach Plattform filtern oder suchen",
@@ -53,7 +53,7 @@
       }
     ],
     "features": [
-      "22+ einzigartige Unicode-Schriftstile sofort generiert",
+      "50 einzigartige Unicode-Schriftstile sofort generiert",
       "Echtzeit-Zeichenzähler für Instagram-Limits",
       "Plattform-Kompatibilitäts-Prüfer (Instagram, WhatsApp, Twitter, Facebook)",
       "Suchen und Filtern von Schriftarten nach Name oder Plattform",

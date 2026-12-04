@@ -14,7 +14,6 @@ import {
   ArrowRight,
   Star,
 } from 'lucide-react';
-import Script from 'next/script';
 import { type Locale } from '@/lib/i18n/config';
 import { type Dictionary } from '@/lib/i18n/get-dictionary';
 import { useLocale } from '@/hooks/useLocale';
@@ -270,7 +269,7 @@ export default function LocaleCategoryPageContent({
 
   return (
     <>
-      <Script
+      <script
         id="category-structured-data"
         type="application/ld+json"
         dangerouslySetInnerHTML={{

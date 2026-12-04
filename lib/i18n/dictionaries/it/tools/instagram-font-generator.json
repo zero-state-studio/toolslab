@@ -1,13 +1,13 @@
 {
-  "title": "Generatore di Font per Instagram",
-  "description": "Genera font Unicode stilizzati per Instagram, WhatsApp e social media",
+  "title": "Font Instagram: Generatore di Scritte",
+  "description": "Font e scritte per Instagram da copiare e incollare: corsivo, grassetto, gotico e caratteri speciali",
   "placeholder": "Digita il tuo testo qui... (es. Il Tuo Nome, Bio, Didascalia)",
   "meta": {
-    "title": "Generatore Font Instagram - Gratis",
-    "description": "Genera font Unicode stilizzati per bio Instagram, stato WhatsApp e social media. Oltre 22 stili con controllo compatibilità piattaforme. Generatore gratuito."
+    "title": "Font Instagram: 50 scritte e caratteri da copiare",
+    "description": "Font per Instagram gratis: scrivi il testo e copia 50 stili tra corsivo, grassetto, gotico e caratteri speciali. Per bio, nome, didascalie e storie. Senza app."
   },
-  "tagline": "Crea stili di testo Unicode accattivanti per i tuoi profili e post sui social media",
-  "pageDescription": "Il generatore di font per Instagram gratuito crea testo Unicode stilizzato per i social media. Trasforma il testo semplice in oltre 22 stili di font unici tra cui grassetto, corsivo, corsive, monospace e font decorativi. Include contatore caratteri in tempo reale per bio Instagram (150 caratteri) e post (2200 caratteri), controllo compatibilità piattaforme (Instagram, WhatsApp, Twitter, Facebook) e funzione di copia istantanea. Perfetto per content creator, influencer e marketer che vogliono distinguersi con testo stilizzato in bio, didascalie e post. Tutti i font funzionano nativamente su tutte le piattaforme senza installazione. Basato su browser con completa privacy.",
+  "tagline": "Scrivi il testo, scegli tra 50 font e scritte per Instagram e copia con un tocco in bio, nome e didascalie",
+  "pageDescription": "Il generatore di font Instagram gratuito trasforma il tuo testo in 50 scritte e caratteri speciali da copiare e incollare: corsivo, grassetto, gotico, monospace, cerchiato, sottolineato e stili decorativi. Scrivi una parola e vedi subito tutte le varianti, poi copiale nella bio, nel nome, nelle didascalie, nelle storie o nei commenti. Sono caratteri Unicode, quindi funzionano su Instagram, WhatsApp, TikTok, Facebook e X senza installare app né font. Il contatore mostra i limiti di Instagram (150 caratteri per la bio, 2200 per i post) e per ogni stile vedi su quali piattaforme si visualizza bene. Tutto avviene nel browser: il testo non viene inviato a nessun server.",
   "ui": {
     "toolTitle": "Generatore di Font per Instagram",
     "yourText": "Il tuo testo",
@@ -33,7 +33,7 @@
     "unicodeStyles": "{count}+ stili di font Unicode unici disponibili"
   },
   "instructions": {
-    "title": "Come usare il Generatore di Font per Instagram",
+    "title": "Come usare i font per Instagram",
     "steps": [
       {
         "title": "Digita o incolla il tuo testo",
@@ -41,7 +41,7 @@
       },
       {
         "title": "Sfoglia gli stili di font generati",
-        "description": "Vedi istantaneamente il tuo testo convertito in oltre 22 stili di font diversi. Ogni stile mostra icone di compatibilità per Instagram, WhatsApp, Twitter e Facebook."
+        "description": "Vedi istantaneamente il tuo testo convertito in oltre 50 stili di font diversi. Ogni stile mostra icone di compatibilità per Instagram, WhatsApp, Twitter e Facebook."
       },
       {
         "title": "Filtra per piattaforma o cerca",
@@ -53,7 +53,7 @@
       }
     ],
     "features": [
-      "22+ stili di font Unicode unici generati istantaneamente",
+      "50 font e scritte Unicode per Instagram generati all'istante",
       "Contatore caratteri in tempo reale per limiti Instagram",
       "Controllo compatibilità piattaforme (Instagram, WhatsApp, Twitter, Facebook)",
       "Cerca e filtra font per nome o piattaforma",
@@ -77,6 +77,8 @@
       "Crea titoli accattivanti per post social"
     ],
     "proTips": [
+      "Per scrivere in corsivo su Instagram: digita il testo, cerca \"corsivo\" tra gli stili, copia e incolla nella bio o nella didascalia",
+      "Per i caratteri speciali nel nome profilo usa uno stile solo: Instagram può rifiutare nomi con troppi simboli diversi",
       "Salva i tuoi stili di font preferiti per accesso rapido successivo",
       "Testa i font sulla tua piattaforma target prima di finalizzare",
       "Combina stili diversi in una bio per effetti creativi",

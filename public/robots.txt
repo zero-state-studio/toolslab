@@ -1,0 +1,9 @@
+# toolslab.dev
+# Cloudflare prepends its managed rules (AI-crawler blocks) to this file.
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://toolslab.dev/sitemap.xml

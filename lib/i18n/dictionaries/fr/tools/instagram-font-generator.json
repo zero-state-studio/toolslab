@@ -4,10 +4,10 @@
   "placeholder": "Tapez votre texte ici... (ex. Votre Nom, Bio, Légende)",
   "meta": {
     "title": "Générateur Polices Instagram",
-    "description": "Générez des polices Unicode stylisées pour bios Instagram, statuts WhatsApp et réseaux sociaux. Plus de 22 styles avec vérification de compatibilité. Gratuit."
+    "description": "Générez des polices Unicode stylisées pour bios Instagram, statuts WhatsApp et réseaux sociaux. Plus de 50 styles avec vérification de compatibilité. Gratuit."
   },
   "tagline": "Créez des styles de texte Unicode accrocheurs pour vos profils et publications sur les réseaux sociaux",
-  "pageDescription": "Le générateur de polices pour Instagram gratuit crée du texte Unicode stylisé pour les réseaux sociaux. Transformez du texte simple en plus de 22 styles de polices uniques incluant gras, italique, cursive, monospace et polices décoratives. Comprend un compteur de caractères en temps réel pour les bios Instagram (150 caractères) et les publications (2200 caractères), un vérificateur de compatibilité des plateformes (Instagram, WhatsApp, Twitter, Facebook) et une fonction de copie instantanée. Parfait pour les créateurs de contenu, influenceurs et spécialistes du marketing qui veulent se démarquer avec du texte stylisé dans les bios, légendes et publications. Toutes les polices fonctionnent nativement sur toutes les plateformes sans installation. Basé sur navigateur avec confidentialité complète.",
+  "pageDescription": "Le générateur de polices pour Instagram gratuit crée du texte Unicode stylisé pour les réseaux sociaux. Transformez du texte simple en plus de 50 styles de polices uniques incluant gras, italique, cursive, monospace et polices décoratives. Comprend un compteur de caractères en temps réel pour les bios Instagram (150 caractères) et les publications (2200 caractères), un vérificateur de compatibilité des plateformes (Instagram, WhatsApp, Twitter, Facebook) et une fonction de copie instantanée. Parfait pour les créateurs de contenu, influenceurs et spécialistes du marketing qui veulent se démarquer avec du texte stylisé dans les bios, légendes et publications. Toutes les polices fonctionnent nativement sur toutes les plateformes sans installation. Basé sur navigateur avec confidentialité complète.",
   "ui": {
     "toolTitle": "Générateur de Polices Instagram",
     "yourText": "Votre texte",
@@ -41,7 +41,7 @@
       },
       {
         "title": "Parcourez les styles de polices générés",
-        "description": "Voyez instantanément votre texte converti en plus de 22 styles de polices différents. Chaque style affiche des icônes de compatibilité pour Instagram, WhatsApp, Twitter et Facebook."
+        "description": "Voyez instantanément votre texte converti en plus de 50 styles de polices différents. Chaque style affiche des icônes de compatibilité pour Instagram, WhatsApp, Twitter et Facebook."
       },
       {
         "title": "Filtrez par plateforme ou recherchez",
@@ -53,7 +53,7 @@
       }
     ],
     "features": [
-      "22+ styles de polices Unicode uniques générés instantanément",
+      "50 styles de polices Unicode uniques générés instantanément",
       "Compteur de caractères en temps réel pour les limites Instagram",
       "Vérificateur de compatibilité des plateformes (Instagram, WhatsApp, Twitter, Facebook)",
       "Recherchez et filtrez les polices par nom ou plateforme",

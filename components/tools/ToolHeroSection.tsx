@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useRef } from 'react';
+import { useState } from 'react';
 import { Sparkles, Zap } from 'lucide-react';
 import { getCurrentHoliday } from '@/lib/utils/holidays';
 import { HolidayOverlay } from '@/components/ui/HolidayOverlay';
@@ -87,14 +87,12 @@ export default function ToolHeroSection({
 }: ToolHeroSectionProps) {
   const aboutLabel = aboutLabelByLocale[locale] ?? aboutLabelByLocale.en;
   const gradient = categoryGradients[categoryId || ''] || 'from-violet-500 to-purple-500';
-  const [isVisible, setIsVisible] = useState(false);
   const [holidayHovered, setHolidayHovered] = useState(false);
   const holiday = getCurrentHoliday();
 
   const tagline = toolTagline || toolDescription;
   const pageDescription = toolPageDescription;
 
-  useEffect(() => { setIsVisible(true); }, []);
 
   // ── Fallback layout (no SEO data) ──────────────────────────────────────────
   if (!toolTagline && !toolPageDescription) {
@@ -102,9 +100,7 @@ export default function ToolHeroSection({
       <div className={`mb-8 text-center ${className}`}>
         <div className="relative mx-auto mb-6 h-20 w-20">
           <div
-            className={`flex h-20 w-20 items-center justify-center rounded-2xl bg-gradient-to-br ${gradient} text-white shadow-lg transition-all duration-500 ${
-              isVisible ? 'scale-100 opacity-100' : 'scale-95 opacity-0'
-            }`}
+            className={`flex h-20 w-20 items-center justify-center rounded-2xl bg-gradient-to-br ${gradient} text-white shadow-lg transition-all duration-500 scale-100 opacity-100`}
           >
             <Zap className="h-10 w-10 text-white" />
           </div>
@@ -126,23 +122,17 @@ export default function ToolHeroSection({
         )}
 
         <h1
-          className={`mb-2 text-3xl font-bold text-slate-900 transition-all delay-100 duration-500 dark:text-white sm:text-4xl lg:text-5xl ${
-            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'
-          }`}
+          className={`mb-2 text-3xl font-bold text-slate-900 transition-all delay-100 duration-500 dark:text-white sm:text-4xl lg:text-5xl translate-y-0 opacity-100`}
         >
           {toolName}
         </h1>
         <p
-          className={`mb-4 text-xl text-slate-700 transition-all delay-150 duration-500 dark:text-slate-300 ${
-            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'
-          }`}
+          className={`mb-4 text-xl text-slate-700 transition-all delay-150 duration-500 dark:text-slate-300 translate-y-0 opacity-100`}
         >
           Professional tool for developers and power users
         </p>
         <p
-          className={`mx-auto max-w-3xl text-slate-600 transition-all delay-200 duration-500 dark:text-slate-400 ${
-            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'
-          }`}
+          className={`mx-auto max-w-3xl text-slate-600 transition-all delay-200 duration-500 dark:text-slate-400 translate-y-0 opacity-100`}
         >
           Streamline your workflow with this powerful development tool designed
           for efficiency and ease of use.
@@ -166,9 +156,7 @@ export default function ToolHeroSection({
         {/* z-10 ensures stacking above sibling flex items */}
         <div className="relative z-10 flex-shrink-0">
           <div
-            className={`flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br ${gradient} text-white shadow-md transition-all duration-300 sm:h-10 sm:w-10 ${
-              isVisible ? 'scale-100 opacity-100' : 'scale-95 opacity-0'
-            }`}
+            className={`flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br ${gradient} text-white shadow-md transition-all duration-300 sm:h-10 sm:w-10 scale-100 opacity-100`}
           >
             <Sparkles className="h-4 w-4 text-white sm:h-5 sm:w-5" />
           </div>
@@ -184,9 +172,7 @@ export default function ToolHeroSection({
         {/* Title and badges */}
         <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1 pt-1.5 sm:gap-x-3 sm:pt-0">
           <h1
-            className={`text-lg font-bold leading-snug tracking-tight text-slate-900 dark:text-white sm:text-2xl ${
-              isVisible ? 'translate-y-0 opacity-100' : 'translate-y-1 opacity-0'
-            } transition-all delay-75 duration-300`}
+            className={`text-lg font-bold leading-snug tracking-tight text-slate-900 dark:text-white sm:text-2xl translate-y-0 opacity-100 transition-all delay-75 duration-300`}
           >
             {toolName}
           </h1>
@@ -201,9 +187,7 @@ export default function ToolHeroSection({
       </div>
 
       <p
-        className={`text-sm text-slate-600 transition-all delay-100 duration-300 dark:text-slate-400 ${
-          isVisible ? 'translate-y-0 opacity-100' : 'translate-y-1 opacity-0'
-        }`}
+        className={`text-sm text-slate-600 transition-all delay-100 duration-300 dark:text-slate-400 translate-y-0 opacity-100`}
       >
         {tagline}
       </p>
