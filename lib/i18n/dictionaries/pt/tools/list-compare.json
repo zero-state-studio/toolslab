@@ -3,8 +3,8 @@
   "description": "Compare múltiplas listas para encontrar diferenças, interseções e uniões com operações avançadas",
   "placeholder": "",
   "meta": {
-    "title": "Comparar Listas - Comparação Online Gratuita",
-    "description": "Compare listas online. Encontre diferenças, interseções e uniões. Ferramenta gratuita de comparação de listas com operações avançadas."
+    "title": "Comparar Listas Online - Diferenças entre Duas Listas",
+    "description": "Compare duas listas online e veja as diferenças na hora: itens só em A, só em B ou em ambas. Ordene, remova duplicados e exporte. Grátis, sem cadastro."
   },
   "tagline": "Compare múltiplas listas com diff avançado e operações de conjunto",
   "pageDescription": "Ferramenta profissional de comparação de listas com operações de conjunto (união, interseção, diferença), correspondência difusa e formatos de saída amigáveis para desenvolvedores. Compare até 10 listas simultaneamente com algoritmos inteligentes para dependências de pacotes, arquivos git, endpoints de API e análise de dados. Recursos incluem diagramas de Venn, correspondência regex, detecção de duplicados e exportação para JSON, CSV, SQL. Perfeito para desenvolvedores, analistas de dados e administradores de sistemas gerenciando listas, arrays e conjuntos de dados.",

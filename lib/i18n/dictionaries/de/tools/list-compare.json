@@ -3,8 +3,8 @@
   "description": "Mehrere Listen vergleichen, um Unterschiede, Schnittmengen und Vereinigungen mit erweiterten Operationen zu finden",
   "placeholder": "",
   "meta": {
-    "title": "Listen-Vergleich - Online Tool",
-    "description": "Zwei Listen online vergleichen: Unterschiede, Schnittmengen und Vereinigungen finden. Sortieren, Duplikate entfernen und exportieren. Kostenloses Tool."
+    "title": "Listen vergleichen - Zwei Listen online abgleichen",
+    "description": "Zwei Listen online vergleichen und Unterschiede sofort sehen: nur in A, nur in B oder in beiden. Sortieren, Duplikate entfernen, exportieren. Kostenlos."
   },
   "tagline": "Mehrere Listen mit erweiterten Diff- und Mengenoperationen vergleichen",
   "pageDescription": "Professionelles Listen-Vergleichs-Tool mit Mengenoperationen (Vereinigung, Schnittmenge, Differenz), Fuzzy-Matching und entwicklerfreundlichen Ausgabeformaten. Vergleichen Sie bis zu 10 Listen gleichzeitig mit intelligenten Algorithmen für Paketabhängigkeiten, Git-Dateien, API-Endpunkte und Datenanalyse. Funktionen: Venn-Diagramme, Regex-Matching, Duplikat-Erkennung und Export nach JSON, CSV, SQL. Perfekt für Entwickler, Datenanalysten und Systemadministratoren, die Listen, Arrays und Datensätze verwalten.",

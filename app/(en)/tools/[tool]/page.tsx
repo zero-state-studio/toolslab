@@ -1,3 +1,4 @@
+import { fitTitle } from '@/lib/seo/fit-title';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Suspense } from 'react';
@@ -90,7 +91,7 @@ export async function generateMetadata({
   }
 
   return {
-    title: finalTitle,
+    title: fitTitle(finalTitle),
     description: seoDescription,
     keywords: keywords.join(', '),
 
