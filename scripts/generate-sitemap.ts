@@ -8,6 +8,14 @@
  * had in the live sitemap; only brand-new URLs get today's date. The index
  * lastmod per locale is the newest URL lastmod in that sitemap. This stops the
  * "every URL changed today" signal that suppresses Google crawl on each regen.
+ *
+ * When the served HTML of already-published pages really changed, restamp them
+ * explicitly with --touch=<regex> (matched against the full URL):
+ *
+ *   npm run sitemap:generate -- --touch='^https://toolslab\.dev(/[a-z]{2})?/tools/'
+ *
+ * Use it only for real content changes: a lastmod that moves without the page
+ * changing teaches Google to ignore the field.
  */
 
 import * as fs from 'fs';
@@ -54,6 +62,21 @@ for (const locale of locales) {
   for (const [url, date] of parseExistingLastmod(locale as Locale)) {
     existingLastmod.set(url, date);
   }
+}
+
+// --touch=<regex>: forget the stored date of matching URLs so they are stamped
+// today, like new URLs. Everything else keeps its date.
+const touchArg = process.argv.find((arg) => arg.startsWith('--touch='));
+let touchedCount = 0;
+if (touchArg) {
+  const touchPattern = new RegExp(touchArg.slice('--touch='.length));
+  for (const url of [...existingLastmod.keys()]) {
+    if (touchPattern.test(url)) {
+      existingLastmod.delete(url);
+      touchedCount += 1;
+    }
+  }
+  console.log(`✏️  --touch ${touchPattern}: ${touchedCount} URL(s) restamped\n`);
 }
 
 // Generate locale-specific sitemaps, tracking the newest lastmod per locale
